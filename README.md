@@ -1,16 +1,28 @@
-## Hi there 👋
+<div align="center">
+  <!-- ตัวหนังสือพิมพ์เองได้อัตโนมัติ -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Mok+%F0%9F%91%8B;Computer+Science+Student;Full-Stack+Developer+%F0%9F%9A%80" alt="Typing SVG" />
+</div>
 
-<!--
-**WWW888ZZZ/WWW888ZZZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
+- 🎓 Computer Science student at Udon Thani Rajabhat University
+- 🎮 Hobbies: Coding, Gaming, and Anime
+- 📫 Contact: **69040249142@udru.ac.th**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,python,c,mysql,linux,git,vscode" alt="Tech Stack" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=WWW888ZZZ&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WWW888ZZZ&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=WWW888ZZZ&theme=tokyonight&hide_border=true" />
+</div>
