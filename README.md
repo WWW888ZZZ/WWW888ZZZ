@@ -47,8 +47,6 @@ interests:
 ```
 
 - 🎓 Computer Science Student at Udon Thani Rajabhat University
-- 💻 Passionate about Full-Stack Development & Software Engineering
-- ⚡ Exploring new technologies and building digital experiences
 - 🎮 Gaming, Anime & Technology Enthusiast
 
 <br clear="right"/>
