@@ -108,9 +108,9 @@ interests:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=WWW888ZZZ&show_icons=true&hide_border=true&bg_color=090014&title_color=22D3EE&icon_color=7C3AED&text_color=C9D1D9&ring_color=22D3EE" alt="GitHub Statistics"/>
+<img src="https://github-stats-extended.vercel.app/api?username=WWW888ZZZ&show_icons=true&hide_border=true&bg_color=090014&title_color=22D3EE&icon_color=7C3AED&text_color=C9D1D9&ring_color=22D3EE" width="49%" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WWW888ZZZ&layout=compact&hide_border=true&bg_color=090014&title_color=22D3EE&text_color=C9D1D9" alt="Top Languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=WWW888ZZZ&layout=compact&hide_border=true&bg_color=090014&title_color=22D3EE&text_color=C9D1D9" width="49%" alt="Top Languages"/>
 
 <br/><br/>
 
