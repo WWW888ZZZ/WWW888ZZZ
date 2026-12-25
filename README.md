@@ -35,14 +35,8 @@
 ```yaml
 name: Wasawat
 alias: WWW888ZZZ
-role: Full-Stack Developer
 education: Computer Science
 university: Udon Thani Rajabhat University
-
-focus:
-  - Web Development
-  - Software Development
-  - UI / UX Engineering
 
 interests:
   - Coding
@@ -50,7 +44,6 @@ interests:
   - Anime
   - Technology
 
-motto: "Code. Create. Innovate."
 ```
 
 - 🎓 Computer Science Student at Udon Thani Rajabhat University
@@ -135,25 +128,8 @@ motto: "Code. Create. Innovate."
 
 </div>
 
----
 
-## `06` // CURRENT FOCUS
-
-<div align="center">
-
-| AREA | STATUS |
-|:---|:---|
-| Frontend Development | ⚡ Improving |
-| Backend Development | ⚡ Building |
-| Database & API | ⚡ Exploring |
-| UI / UX Design | ⚡ Creating |
-| Software Engineering | 🚀 Growing |
-
-</div>
-
----
-
-## `07` // BEYOND THE CODE
+## `06` // BEYOND THE CODE
 
 <div align="center">
 
@@ -162,8 +138,6 @@ motto: "Code. Create. Innovate."
 | Play | Watch | Build | Explore |
 
 <br/>
-
-### `DREAM BIG. CODE BIGGER.`
 
 *Thanks for visiting my profile.*
 
