@@ -12,7 +12,7 @@
 
 <!-- TYPING ANIMATION -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&height=50&lines=Computer+Science+Student;Full-Stack+Developer;Building+Digital+Experiences;Code.+Create.+Innovate." alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&height=50&lines=Computer+Science+Student;" alt="Typing Animation"/>
 
 <br/>
 
