@@ -8,7 +8,7 @@
 
 <!-- HERO BANNER -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090014,40:4C1D95,75:0891B2,100:090014&text=WASAWAT&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20CODE%20ARCHITECT&descSize=16&descAlignY=58&animation=fadeIn&stroke=22D3EE&strokeWidth=1" width="100%" alt="Wasawat Cyber Developer Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090014,40:4C1D95,75:0891B2,100:090014&text=WASAWAT&fontSize=65&fontColor=FFFFFF&fontAlignY=38&&descSize=16&descAlignY=58&animation=fadeIn&stroke=22D3EE&strokeWidth=1" width="100%" alt="Wasawat Cyber Developer Banner"/>
 
 <!-- TYPING ANIMATION -->
 
